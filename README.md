@@ -3,7 +3,7 @@
 
 ## About Me
 
-- B.Tech CSE Student at K.R. Mangalam University
+- BCA Cyber student at K.R. Mangalam University
 - Expected Graduation: 2029
 - Currently learning Python, Linux shell scripting, Git and GitHub workflows.
 - Interested in: [Add your chosen specialisation]
